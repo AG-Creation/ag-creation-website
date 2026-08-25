@@ -1,2 +1,2 @@
 # ag-creation-website
-AG-creation — Studio wizualnej prezentacji nieruchomości, inwestycji i projektów biznesowych.
+TERTIO Studio — One partner. One vision. One coherent project presentation.
